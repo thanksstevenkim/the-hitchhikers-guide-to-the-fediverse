@@ -37899,7 +37899,7 @@
     "host": "cybre.club",
     "url": "https://cybre.club",
     "source": "legacy",
-    "platform": "firefish"
+    "platform": "sharkey"
   },
   {
     "host": "cybre.ninja",
@@ -167757,7 +167757,7 @@
     "host": "social.joshuarocks.me",
     "url": "https://social.joshuarocks.me",
     "source": "peer",
-    "platform": "gotosocial"
+    "platform": "mastodon"
   },
   {
     "host": "social.josko.org",
