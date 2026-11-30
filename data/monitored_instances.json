@@ -89037,7 +89037,7 @@
     "host": "lmd.vg",
     "url": "https://lmd.vg",
     "source": "peer",
-    "platform": "aniverse"
+    "platform": "verse"
   },
   {
     "host": "lms.clincove.com",
@@ -159489,7 +159489,7 @@
     "host": "sns.mszpro.com",
     "url": "https://sns.mszpro.com",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "magicat"
   },
   {
     "host": "sns.myxoz.net",
