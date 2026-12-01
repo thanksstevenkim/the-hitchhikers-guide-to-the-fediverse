@@ -39465,7 +39465,7 @@
     "host": "davidpeach.me",
     "url": "https://davidpeach.me",
     "source": "legacy",
-    "platform": "davidpeach-me"
+    "platform": "wordpress"
   },
   {
     "host": "davidturgeon.net",
@@ -62895,7 +62895,7 @@
     "host": "glitch.dumbly.net",
     "url": "https://glitch.dumbly.net",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "glitch.greatpyramid.social",
@@ -162033,7 +162033,7 @@
     "host": "social.bloodedge.io",
     "url": "https://social.bloodedge.io",
     "source": "peer",
-    "platform": "misskey"
+    "platform": "kagari"
   },
   {
     "host": "social.bloom.casa",
