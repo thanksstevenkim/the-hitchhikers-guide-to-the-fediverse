@@ -3255,7 +3255,7 @@
     "host": "akce-jinak.cz",
     "url": "https://akce-jinak.cz",
     "source": "peer",
-    "platform": "mobilizon"
+    "platform": "gancio"
   },
   {
     "host": "akce.cyberladies.cz",
@@ -119007,7 +119007,7 @@
     "host": "mutualaidspace.org",
     "url": "https://mutualaidspace.org",
     "source": "peer",
-    "platform": "mastodon"
+    "platform": "yonder"
   },
   {
     "host": "mux.akanet.fr",
