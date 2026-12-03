@@ -39465,7 +39465,7 @@
     "host": "davidpeach.me",
     "url": "https://davidpeach.me",
     "source": "legacy",
-    "platform": "wordpress"
+    "platform": "davidpeach-me"
   },
   {
     "host": "davidturgeon.net",
@@ -60790,12 +60790,6 @@
     "url": "https://gast.social",
     "source": "legacy",
     "platform": "mastodon"
-  },
-  {
-    "host": "gatamoixa.cat",
-    "url": "https://gatamoixa.cat",
-    "source": "peer",
-    "platform": "wordpress"
   },
   {
     "host": "gateway-probe.matters.town",
@@ -162261,7 +162255,7 @@
     "host": "social.brookslawson.com",
     "url": "https://social.brookslawson.com",
     "source": "legacy",
-    "platform": "gotosocial"
+    "platform": "catodon"
   },
   {
     "host": "social.brotherpsyche.social",
@@ -167001,7 +166995,7 @@
     "host": "social.i-g-u.be",
     "url": "https://social.i-g-u.be",
     "source": "peer",
-    "platform": "sharkey"
+    "platform": "catodon"
   },
   {
     "host": "social.iamforum.space",
@@ -175203,7 +175197,7 @@
     "host": "social.stuxie.dev",
     "url": "https://social.stuxie.dev",
     "source": "peer",
-    "platform": "gotosocial"
+    "platform": "stoots"
   },
   {
     "host": "social.stws.co.uk",
@@ -198352,7 +198346,7 @@
     "host": "velez.top",
     "url": "https://velez.top",
     "source": "peer",
-    "platform": "wordpress"
+    "platform": "ghost"
   },
   {
     "host": "velhaestante.com.br",
@@ -208102,6 +208096,13 @@
     "host": "www.gasparitsch.org",
     "url": "https://www.gasparitsch.org",
     "source": "peer",
+    "platform": "wordpress"
+  },
+  {
+    "host": "www.gatamoixa.cat",
+    "url": "https://gatamoixa.cat",
+    "source": "peer",
+    "name": "gatamoixa.cat",
     "platform": "wordpress"
   },
   {
