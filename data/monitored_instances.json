@@ -6102,6 +6102,13 @@
     "platform": "mastodon"
   },
   {
+    "host": "anna.kiwi",
+    "url": "https://blog.anna.kiwi",
+    "source": "legacy",
+    "name": "blog.anna.kiwi",
+    "platform": "wordpress"
+  },
+  {
     "host": "annakirche.at",
     "url": "https://annakirche.at",
     "source": "legacy",
@@ -14170,12 +14177,6 @@
     "url": "https://blog.anghenfil.de",
     "source": "peer",
     "platform": "writefreely"
-  },
-  {
-    "host": "blog.anna.kiwi",
-    "url": "https://blog.anna.kiwi",
-    "source": "legacy",
-    "platform": "wordpress"
   },
   {
     "host": "blog.annabyang.com",
@@ -126387,7 +126388,7 @@
     "host": "old.sharlayan.in",
     "url": "https://old.sharlayan.in",
     "source": "legacy",
-    "platform": "misskey"
+    "platform": "cherrypick"
   },
   {
     "host": "old.shroombiosis.com",
