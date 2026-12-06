@@ -6103,9 +6103,8 @@
   },
   {
     "host": "anna.kiwi",
-    "url": "https://blog.anna.kiwi",
+    "url": "https://anna.kiwi",
     "source": "legacy",
-    "name": "blog.anna.kiwi",
     "platform": "wordpress"
   },
   {
@@ -51544,7 +51543,7 @@
     "host": "fedi.flauschhaufen.jetzt",
     "url": "https://fedi.flauschhaufen.jetzt",
     "source": "peer",
-    "platform": "sharkey"
+    "platform": "misskey"
   },
   {
     "host": "fedi.flw5.de",
@@ -151168,7 +151167,7 @@
     "host": "s.hirtz.pm",
     "url": "https://s.hirtz.pm",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "s.humopery.space",
@@ -154151,6 +154150,13 @@
     "url": "https://selfdon.0x7c4.com",
     "source": "legacy",
     "platform": "mastodon"
+  },
+  {
+    "host": "selfempowered.net",
+    "url": "https://sma.selfempowered.net",
+    "source": "peer",
+    "name": "sma.selfempowered.net",
+    "platform": "wordpress"
   },
   {
     "host": "selfhosted.cafe",
@@ -157907,12 +157913,6 @@
     "url": "https://sm.owobots.com",
     "source": "legacy",
     "platform": "sharkey"
-  },
-  {
-    "host": "sma.selfempowered.net",
-    "url": "https://sma.selfempowered.net",
-    "source": "peer",
-    "platform": "wordpress"
   },
   {
     "host": "small-log.smallinnovations.nl",
@@ -162034,7 +162034,7 @@
     "host": "social.bloom.casa",
     "url": "https://social.bloom.casa",
     "source": "peer",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "social.blums.nl",
