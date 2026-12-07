@@ -39465,7 +39465,7 @@
     "host": "davidpeach.me",
     "url": "https://davidpeach.me",
     "source": "legacy",
-    "platform": "davidpeach-me"
+    "platform": "wordpress"
   },
   {
     "host": "davidturgeon.net",
@@ -51381,7 +51381,7 @@
     "host": "fedi.dobiko.net",
     "url": "https://fedi.dobiko.net",
     "source": "peer",
-    "platform": "sharkey"
+    "platform": "catodon"
   },
   {
     "host": "fedi.dollth.ing",
@@ -56607,7 +56607,7 @@
     "host": "foreveryou.ng",
     "url": "https://foreveryou.ng",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "hometown"
   },
   {
     "host": "forfreedom.at",
@@ -154153,9 +154153,8 @@
   },
   {
     "host": "selfempowered.net",
-    "url": "https://sma.selfempowered.net",
+    "url": "https://selfempowered.net",
     "source": "peer",
-    "name": "sma.selfempowered.net",
     "platform": "wordpress"
   },
   {
