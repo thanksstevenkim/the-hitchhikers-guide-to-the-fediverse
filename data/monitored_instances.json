@@ -31512,6 +31512,13 @@
     "platform": "mastodon"
   },
   {
+    "host": "celticschronicle.com",
+    "url": "https://www.celticschronicle.com",
+    "source": "peer",
+    "name": "www.celticschronicle.com",
+    "platform": "ghost"
+  },
+  {
     "host": "cenkebret.com",
     "url": "https://cenkebret.com",
     "source": "legacy",
@@ -39465,7 +39472,7 @@
     "host": "davidpeach.me",
     "url": "https://davidpeach.me",
     "source": "legacy",
-    "platform": "wordpress"
+    "platform": "davidpeach-me"
   },
   {
     "host": "davidturgeon.net",
@@ -134757,7 +134764,7 @@
     "host": "photos.neillans.co.uk",
     "url": "https://photos.neillans.co.uk",
     "source": "legacy",
-    "platform": "pixelfed"
+    "platform": "studiofed"
   },
   {
     "host": "photos.passtheballsocrates.com",
@@ -175659,7 +175666,7 @@
     "host": "social.technoetic.com",
     "url": "https://social.technoetic.com",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "mastodon-archive"
   },
   {
     "host": "social.techreclaimers.club",
@@ -206789,12 +206796,6 @@
     "url": "https://www.celesteh.com",
     "source": "peer",
     "platform": "wordpress"
-  },
-  {
-    "host": "www.celticschronicle.com",
-    "url": "https://www.celticschronicle.com",
-    "source": "peer",
-    "platform": "ghost"
   },
   {
     "host": "www.cepremap.fr",
