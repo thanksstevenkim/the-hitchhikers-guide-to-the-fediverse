@@ -14151,7 +14151,7 @@
     "host": "blog.andreabont.it",
     "url": "https://blog.andreabont.it",
     "source": "legacy",
-    "platform": "writefreely"
+    "platform": "ghost"
   },
   {
     "host": "blog.andrewarcana.com",
@@ -31513,9 +31513,8 @@
   },
   {
     "host": "celticschronicle.com",
-    "url": "https://www.celticschronicle.com",
+    "url": "https://celticschronicle.com",
     "source": "peer",
-    "name": "www.celticschronicle.com",
     "platform": "ghost"
   },
   {
@@ -144466,7 +144465,7 @@
     "host": "pyfed.mitchelltribe.social",
     "url": "https://pyfed.mitchelltribe.social",
     "source": "peer",
-    "platform": "pylova"
+    "platform": "piefed"
   },
   {
     "host": "pyfedi.deep-rose.org",
