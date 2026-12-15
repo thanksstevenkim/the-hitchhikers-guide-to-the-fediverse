@@ -46159,9 +46159,8 @@
   },
   {
     "host": "elltube.gr",
-    "url": "https://www.elltube.gr",
+    "url": "https://elltube.gr",
     "source": "peer",
-    "name": "www.elltube.gr",
     "platform": "peertube"
   },
   {
@@ -95830,7 +95829,7 @@
     "host": "mastodon-relay.thedoodleproject.net",
     "url": "https://mastodon-relay.thedoodleproject.net",
     "source": "legacy",
-    "platform": "aoderelay"
+    "platform": "fedrelay"
   },
   {
     "host": "mastodon-sheep-smile.com",
@@ -171964,7 +171963,7 @@
     "host": "social.otavio.mp",
     "url": "https://social.otavio.mp",
     "source": "legacy",
-    "platform": "sharkey"
+    "platform": "catodon"
   },
   {
     "host": "social.otsuka.systems",
