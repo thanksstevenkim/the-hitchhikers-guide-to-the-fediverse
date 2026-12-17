@@ -31440,6 +31440,13 @@
     "platform": "ghost"
   },
   {
+    "host": "ceciliaweckstrom.com",
+    "url": "https://www.ceciliaweckstrom.com",
+    "source": "peer",
+    "name": "www.ceciliaweckstrom.com",
+    "platform": "ghost"
+  },
+  {
     "host": "cecilieaugensen.com",
     "url": "https://cecilieaugensen.com",
     "source": "legacy",
@@ -206787,12 +206794,6 @@
   {
     "host": "www.caviarandcrimes.com",
     "url": "https://www.caviarandcrimes.com",
-    "source": "peer",
-    "platform": "ghost"
-  },
-  {
-    "host": "www.ceciliaweckstrom.com",
-    "url": "https://www.ceciliaweckstrom.com",
     "source": "peer",
     "platform": "ghost"
   },
