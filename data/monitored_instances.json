@@ -22857,7 +22857,7 @@
     "host": "blog.sheftel.net",
     "url": "https://blog.sheftel.net",
     "source": "legacy",
-    "platform": "wordpress"
+    "platform": "ghost"
   },
   {
     "host": "blog.shields.network",
@@ -31441,9 +31441,8 @@
   },
   {
     "host": "ceciliaweckstrom.com",
-    "url": "https://www.ceciliaweckstrom.com",
+    "url": "https://ceciliaweckstrom.com",
     "source": "peer",
-    "name": "www.ceciliaweckstrom.com",
     "platform": "ghost"
   },
   {
@@ -73612,7 +73611,7 @@
     "host": "idno.werd.io",
     "url": "https://idno.werd.io",
     "source": "peer",
-    "platform": "known"
+    "platform": "idno"
   },
   {
     "host": "idolheaven.org",
@@ -101584,7 +101583,7 @@
     "host": "mastodon.my.id",
     "url": "https://mastodon.my.id",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "mastodon.myacs.com",
@@ -105442,7 +105441,7 @@
     "host": "mastodon.yohan.es",
     "url": "https://mastodon.yohan.es",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "mastodon.yousack.net",
@@ -110890,7 +110889,7 @@
     "host": "missiletest.site",
     "url": "https://missiletest.site",
     "source": "legacy",
-    "platform": "pleroma"
+    "platform": "akkoma"
   },
   {
     "host": "missionmedia.asia",
@@ -125182,7 +125181,7 @@
     "host": "nw.hnpse.com",
     "url": "https://nw.hnpse.com",
     "source": "peer",
-    "platform": "sharkey"
+    "platform": "misskey"
   },
   {
     "host": "nwb.social",
@@ -155680,7 +155679,7 @@
     "host": "shitpost.chayka43.ru",
     "url": "https://shitpost.chayka43.ru",
     "source": "peer",
-    "platform": "sharkey"
+    "platform": "misskey"
   },
   {
     "host": "shitpost.cloud",
@@ -204449,7 +204448,7 @@
     "host": "wolf.or.kr",
     "url": "https://wolf.or.kr",
     "source": "peer",
-    "platform": "wafrn"
+    "platform": "eunha"
   },
   {
     "host": "wolfdo.gg",
