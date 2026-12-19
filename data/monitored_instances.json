@@ -40023,7 +40023,7 @@
     "host": "deletethis.lol",
     "url": "https://deletethis.lol",
     "source": "legacy",
-    "platform": "iceshrimp"
+    "platform": "sharkey"
   },
   {
     "host": "deliberativesuper.com.au",
@@ -46935,7 +46935,7 @@
     "host": "entangled.club",
     "url": "https://entangled.club",
     "source": "peer",
-    "platform": "mastodon"
+    "platform": "hometown"
   },
   {
     "host": "entangledstates.org",
@@ -184372,7 +184372,7 @@
     "host": "t.joeldebruijn.nl",
     "url": "https://t.joeldebruijn.nl",
     "source": "legacy",
-    "platform": "gotosocial"
+    "platform": "snac"
   },
   {
     "host": "t.kaikoga.net",
