@@ -33729,7 +33729,7 @@
     "host": "cloud.luon.net",
     "url": "https://cloud.luon.net",
     "source": "legacy",
-    "platform": "luon cloud"
+    "platform": "nextcloud-social"
   },
   {
     "host": "cloud.memyx.eu",
@@ -39477,7 +39477,7 @@
     "host": "davidpeach.me",
     "url": "https://davidpeach.me",
     "source": "legacy",
-    "platform": "davidpeach-me"
+    "platform": "wordpress"
   },
   {
     "host": "davidturgeon.net",
@@ -40023,7 +40023,7 @@
     "host": "deletethis.lol",
     "url": "https://deletethis.lol",
     "source": "legacy",
-    "platform": "sharkey"
+    "platform": "catodon"
   },
   {
     "host": "deliberativesuper.com.au",
