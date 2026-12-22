@@ -111699,7 +111699,7 @@
     "host": "misskey.hatachanoima.net",
     "url": "https://misskey.hatachanoima.net",
     "source": "legacy",
-    "platform": "cherrypick"
+    "platform": "hataskey"
   },
   {
     "host": "misskey.haun.jp",
@@ -162153,7 +162153,7 @@
     "host": "social.bosunpkm.com",
     "url": "https://social.bosunpkm.com",
     "source": "peer",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "social.boverie.eu",
