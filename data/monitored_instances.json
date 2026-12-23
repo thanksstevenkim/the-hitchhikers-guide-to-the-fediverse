@@ -50673,7 +50673,7 @@
     "host": "feddit.com",
     "url": "https://feddit.com",
     "source": "peer",
-    "platform": "peblish"
+    "platform": "feddit-core"
   },
   {
     "host": "feddit.dk",
@@ -125784,12 +125784,6 @@
     "platform": "mastodon"
   },
   {
-    "host": "oceanvibe.nz",
-    "url": "https://oceanvibe.nz",
-    "source": "legacy",
-    "platform": "sharkey"
-  },
-  {
     "host": "ocf.masto.host",
     "url": "https://ocf.masto.host",
     "source": "legacy",
@@ -134007,7 +134001,7 @@
     "host": "peuuan.com",
     "url": "https://peuuan.com",
     "source": "peer",
-    "platform": "mastodon"
+    "platform": "peuuan"
   },
   {
     "host": "pezmi.co",
@@ -171621,6 +171615,13 @@
     "host": "social.occasionallycogent.com",
     "url": "https://social.occasionallycogent.com",
     "source": "legacy",
+    "platform": "gotosocial"
+  },
+  {
+    "host": "social.oceanvibe.nz",
+    "url": "https://oceanvibe.nz",
+    "source": "legacy",
+    "name": "oceanvibe.nz",
     "platform": "gotosocial"
   },
   {
@@ -226564,7 +226565,7 @@
     "host": "x.y05.eu",
     "url": "https://x.y05.eu",
     "source": "peer",
-    "platform": "stabbypossum"
+    "platform": "dasyure"
   },
   {
     "host": "x.zyi.io",
