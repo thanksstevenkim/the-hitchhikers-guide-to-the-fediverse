@@ -33699,7 +33699,7 @@
     "host": "cloud.josandcamila.com",
     "url": "https://cloud.josandcamila.com",
     "source": "peer",
-    "platform": "nextcloud social"
+    "platform": "aloha-social"
   },
   {
     "host": "cloud.krahfonseca.de",
@@ -33729,7 +33729,7 @@
     "host": "cloud.luon.net",
     "url": "https://cloud.luon.net",
     "source": "legacy",
-    "platform": "nextcloud-social"
+    "platform": "aloha-social"
   },
   {
     "host": "cloud.memyx.eu",
@@ -33747,7 +33747,7 @@
     "host": "cloud.schmidl.dev",
     "url": "https://cloud.schmidl.dev",
     "source": "peer",
-    "platform": "nextcloud-social"
+    "platform": "aloha-social"
   },
   {
     "host": "cloud.simon-koester.de",
@@ -120069,7 +120069,7 @@
     "host": "nas.teledyn.com",
     "url": "https://nas.teledyn.com",
     "source": "peer",
-    "platform": "teledyn nc"
+    "platform": "aloha-social"
   },
   {
     "host": "nashi.banky.club",
@@ -151461,7 +151461,7 @@
     "host": "s44opa.ddns.net",
     "url": "https://s44opa.ddns.net",
     "source": "peer",
-    "platform": "nextcloud social"
+    "platform": "aloha-social"
   },
   {
     "host": "s6jr.com",
@@ -171619,9 +171619,8 @@
   },
   {
     "host": "social.oceanvibe.nz",
-    "url": "https://oceanvibe.nz",
+    "url": "https://social.oceanvibe.nz",
     "source": "legacy",
-    "name": "oceanvibe.nz",
     "platform": "gotosocial"
   },
   {
