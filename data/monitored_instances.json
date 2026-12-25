@@ -144507,7 +144507,7 @@
     "host": "pysio.blog",
     "url": "https://pysio.blog",
     "source": "legacy",
-    "platform": "sharkey"
+    "platform": "krillkey"
   },
   {
     "host": "pythag.net",
@@ -173187,7 +173187,7 @@
     "host": "social.rcelko.ch",
     "url": "https://social.rcelko.ch",
     "source": "legacy",
-    "platform": "pleroma"
+    "platform": "gotosocial"
   },
   {
     "host": "social.rdl.ph",
