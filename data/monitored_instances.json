@@ -6468,12 +6468,6 @@
     "platform": "friendica"
   },
   {
-    "host": "antisocialparadise.net",
-    "url": "https://antisocialparadise.net",
-    "source": "legacy",
-    "platform": "mastodon"
-  },
-  {
     "host": "anton-tartz.de",
     "url": "https://anton-tartz.de",
     "source": "legacy",
@@ -33723,7 +33717,7 @@
     "host": "cloud.laurahargreaves.com",
     "url": "https://cloud.laurahargreaves.com",
     "source": "peer",
-    "platform": "nextcloud-social"
+    "platform": "aloha-social"
   },
   {
     "host": "cloud.luon.net",
@@ -49023,7 +49017,7 @@
     "host": "explorat.ion.ovh",
     "url": "https://explorat.ion.ovh",
     "source": "peer",
-    "platform": "forte"
+    "platform": "picosocial"
   },
   {
     "host": "explorateur.ai",
@@ -122643,7 +122637,7 @@
     "host": "nextcloud.henze-online.de",
     "url": "https://nextcloud.henze-online.de",
     "source": "peer",
-    "platform": "nextcloud-social"
+    "platform": "aloha-social"
   },
   {
     "host": "nextcloud.mplabs.cloud",
@@ -206009,6 +206003,13 @@
     "url": "https://www.anthonygladman.com",
     "source": "peer",
     "platform": "ghost"
+  },
+  {
+    "host": "www.antisocialparadise.net",
+    "url": "https://antisocialparadise.net",
+    "source": "legacy",
+    "name": "antisocialparadise.net",
+    "platform": "mastodon"
   },
   {
     "host": "www.antoineschmitt.com",
