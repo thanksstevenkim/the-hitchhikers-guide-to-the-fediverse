@@ -6255,7 +6255,7 @@
     "host": "ansico.dk",
     "url": "https://ansico.dk",
     "source": "legacy",
-    "platform": "fedipress"
+    "platform": "fediphp"
   },
   {
     "host": "ansole.org",
@@ -41169,7 +41169,7 @@
     "host": "developers.live",
     "url": "https://developers.live",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "ministodon"
   },
   {
     "host": "developers.sutty.nl",
@@ -59871,7 +59871,7 @@
     "host": "furrysocial.ru",
     "url": "https://furrysocial.ru",
     "source": "legacy",
-    "platform": "misskey"
+    "platform": "sharkey"
   },
   {
     "host": "furs.social",
@@ -71283,7 +71283,7 @@
     "host": "homequirer.com",
     "url": "https://homequirer.com",
     "source": "legacy",
-    "platform": "wordpress"
+    "platform": "teme"
   },
   {
     "host": "homestead.social",
@@ -95415,6 +95415,13 @@
     "host": "masto.neb.host",
     "url": "https://masto.neb.host",
     "source": "legacy",
+    "platform": "mastodon"
+  },
+  {
+    "host": "masto.negs.info",
+    "url": "https://negs.info",
+    "source": "peer",
+    "name": "negs.info",
     "platform": "mastodon"
   },
   {
@@ -120387,7 +120394,7 @@
     "host": "nc.xn--stefan-hhn-lcb.de",
     "url": "https://nc.xn--stefan-hhn-lcb.de",
     "source": "peer",
-    "platform": "nextcloud-social"
+    "platform": "aloha-social"
   },
   {
     "host": "ncbt.space",
@@ -120526,12 +120533,6 @@
     "url": "https://negro-milanesa.sutty.nl",
     "source": "legacy",
     "platform": "sutty-distributed-press"
-  },
-  {
-    "host": "negs.info",
-    "url": "https://negs.info",
-    "source": "peer",
-    "platform": "wordpress"
   },
   {
     "host": "neighborhood.11ty.dev",
@@ -206006,9 +206007,8 @@
   },
   {
     "host": "www.antisocialparadise.net",
-    "url": "https://antisocialparadise.net",
+    "url": "https://www.antisocialparadise.net",
     "source": "legacy",
-    "name": "antisocialparadise.net",
     "platform": "mastodon"
   },
   {
