@@ -91629,7 +91629,7 @@
     "host": "m.rse43.com",
     "url": "https://m.rse43.com",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "kopje"
   },
   {
     "host": "m.rvf6.com",
@@ -95419,9 +95419,8 @@
   },
   {
     "host": "masto.negs.info",
-    "url": "https://negs.info",
+    "url": "https://masto.negs.info",
     "source": "peer",
-    "name": "negs.info",
     "platform": "mastodon"
   },
   {
@@ -120694,7 +120693,7 @@
     "host": "nekosat.work",
     "url": "https://nekosat.work",
     "source": "legacy",
-    "platform": "pleroma"
+    "platform": "nekoma"
   },
   {
     "host": "nekospace.cloud",
@@ -124535,12 +124534,6 @@
     "url": "https://nothing-ever.works",
     "source": "legacy",
     "platform": "iceshrimp"
-  },
-  {
-    "host": "nothinggoodgetsaway.com",
-    "url": "https://nothinggoodgetsaway.com",
-    "source": "legacy",
-    "platform": "ghost"
   },
   {
     "host": "nothingwasrecorded.blog",
@@ -183575,7 +183568,7 @@
     "host": "surmonserveur.fr",
     "url": "https://surmonserveur.fr",
     "source": "legacy",
-    "platform": "sharkey"
+    "platform": "gotosocial"
   },
   {
     "host": "surr.eali.st",
@@ -203285,7 +203278,7 @@
     "host": "webfan.de",
     "url": "https://webfan.de",
     "source": "peer",
-    "platform": "webfan"
+    "platform": "aloha-social"
   },
   {
     "host": "webfixer.ro",
@@ -213473,6 +213466,13 @@
     "host": "www.nothing.ch",
     "url": "https://www.nothing.ch",
     "source": "legacy",
+    "platform": "ghost"
+  },
+  {
+    "host": "www.nothinggoodgetsaway.com",
+    "url": "https://nothinggoodgetsaway.com",
+    "source": "legacy",
+    "name": "nothinggoodgetsaway.com",
     "platform": "ghost"
   },
   {
