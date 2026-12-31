@@ -807,7 +807,7 @@
     "host": "8bitar.io",
     "url": "https://8bitar.io",
     "source": "legacy",
-    "platform": "mastodon"
+    "platform": "gotosocial"
   },
   {
     "host": "8bitorbust.info",
@@ -47882,12 +47882,6 @@
   {
     "host": "euan.scot",
     "url": "https://euan.scot",
-    "source": "legacy",
-    "platform": "ghost"
-  },
-  {
-    "host": "euantorano.co.uk",
-    "url": "https://euantorano.co.uk",
     "source": "legacy",
     "platform": "ghost"
   },
@@ -125229,7 +125223,7 @@
     "host": "nx40695.your-storageshare.de",
     "url": "https://nx40695.your-storageshare.de",
     "source": "legacy",
-    "platform": "nextcloud social"
+    "platform": "aloha-social"
   },
   {
     "host": "nx67.your-storageshare.de",
@@ -207646,6 +207640,13 @@
     "host": "www.etherionconsulting.com",
     "url": "https://www.etherionconsulting.com",
     "source": "legacy",
+    "platform": "ghost"
+  },
+  {
+    "host": "www.euantorano.co.uk",
+    "url": "https://euantorano.co.uk",
+    "source": "legacy",
+    "name": "euantorano.co.uk",
     "platform": "ghost"
   },
   {
