@@ -182,9 +182,11 @@ Seeds have two roles. A `discovery` seed is a starting point for a peer path sup
 | Events and groups | Mobilizon | `mobilizon.fr` | coverage | Added in this phase |
 | General social networking | Friendica | `friendica.world` | coverage | Added in this phase |
 | Hubs and publishing | Hubzilla | `hub.netzgemeinde.eu` | coverage | Added in this phase |
-| Long-form blogging | WriteFreely | `write.as` | coverage | Added in this phase |
+| Long-form blogging | WriteFreely | `noblogo.org` | coverage | Replaced (2026-12-31) |
 | Audio and music | Funkwhale | — | coverage | Gap |
 | Software forges | Forgejo | — | coverage | Gap |
+
+2026-12-31: The representative WriteFreely seed was changed from `write.as` to `noblogo.org` following repeated collection failures. `write.as` remains in the persistent monitored registry for recovery checks.
 
 The scheduled workflow runs daily at 21:00 UTC. It collects into an isolated staging directory, builds `software_registry.json`, validates the complete dataset, promotes validated outputs, commits changed tracked data, and deploys the public Pages artifact.
 
