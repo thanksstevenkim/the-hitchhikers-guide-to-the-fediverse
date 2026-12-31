@@ -245,6 +245,15 @@ python -m pytest
 - Candidates are **not individually verified or automatically added** to `monitored_instances.json` or `stats.ok.json`. Review candidates, use `fetch_stats.py --input` for ingestion, and run `validate_data.py` before accepting updates. Passing heuristic filtering is not a safety guarantee.
 - This independent workflow does not commit data or deploy Pages. Scheduled runs can start late or time out during a large scan.
 
+### Ongoing dataset refresh (from 2027)
+
+The goal is to keep the Fediverse observations current and representative, not simply to keep the service online or increase the host count. Continue daily statistics updates, weekly discovery, and fortnightly operational checks; review candidate verification and possible ingestion once per month.
+
+- Compare published hosts (GOOD+WARN), total monitored hosts, additions, recoveries, failures, run duration, and retry usage.
+- Review discovery artifacts retained for 30 days, check spam, duplicates, and aliases, and select a small candidate batch. The proposed first pilot range is 100–300 candidates, not a target number of additions. Adjust subsequent batch sizes based on success rate and collection cost.
+- Verify candidates with `fetch_stats.py --input` in an isolated data directory, rebuild the registry with `build_software_registry.py`, and run `validate_data.py`. Review the difference from the existing data and propose only successfully collected and validated new hosts in a separate pull request.
+- Require passing CI and merge approval, then check the result in the next scheduled collection. If no candidates qualify or collection stability is at risk, defer ingestion and record the reason. Bulk ingestion and automatic admission are outside this policy.
+
 ## Main scripts
 ## Automatic software classification review
 
