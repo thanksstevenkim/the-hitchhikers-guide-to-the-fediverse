@@ -194,9 +194,11 @@ seed는 두 역할을 가집니다. `discovery` seed는 수집기가 지원하�
 | 행사·그룹 | Mobilizon | `mobilizon.fr` | coverage | 이번 보강 |
 | 범용 소셜 네트워크 | Friendica | `friendica.world` | coverage | 이번 보강 |
 | 허브·퍼블리싱 | Hubzilla | `hub.netzgemeinde.eu` | coverage | 이번 보강 |
-| 장문 블로그 | WriteFreely | `write.as` | coverage | 이번 보강 |
+| 장문 블로그 | WriteFreely | `noblogo.org` | coverage | 교체 (2026-12-31) |
 | 오디오·음악 | Funkwhale | — | coverage | 미보강 |
 | 소프트웨어 포지 | Forgejo | — | coverage | 미보강 |
+
+2026-12-31: 반복적인 통계 수집 실패로 WriteFreely 대표 seed를 `write.as`에서 `noblogo.org`로 교체했습니다. `write.as`는 기존 monitored registry에 그대로 유지하여 복구 여부를 계속 관측합니다.
 
 ### 소프트웨어 taxonomy
 
