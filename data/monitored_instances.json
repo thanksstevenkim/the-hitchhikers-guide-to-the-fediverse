@@ -123500,7 +123500,7 @@
   {
     "host": "noblogo.org",
     "url": "https://noblogo.org",
-    "source": "legacy",
+    "source": "seed",
     "platform": "writefreely"
   },
   {
@@ -175869,7 +175869,7 @@
     "host": "social.thedemocracyadvocate.com",
     "url": "https://social.thedemocracyadvocate.com",
     "source": "peer",
-    "platform": "misskey"
+    "platform": "gotosocial"
   },
   {
     "host": "social.thedevane.family",
@@ -207644,9 +207644,8 @@
   },
   {
     "host": "www.euantorano.co.uk",
-    "url": "https://euantorano.co.uk",
+    "url": "https://www.euantorano.co.uk",
     "source": "legacy",
-    "name": "euantorano.co.uk",
     "platform": "ghost"
   },
   {
